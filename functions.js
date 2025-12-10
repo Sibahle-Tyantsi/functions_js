@@ -6,7 +6,7 @@ function add(num1,num2){
     return num1+num2
 }
 
-let greetingMessage = greet("Sibahle")
+let greetingMessage = greet("Steve")
 let sum = add(5, 10)
 
 console.log(greetingMessage);
